@@ -1,6 +1,6 @@
 
 
-# 👩‍💻 Elena Khadasevich
+# 👩‍💻 Elena
 **Frontend Developer | React & TypeScript Enthusiast**
 
 🎓 Minsk College of Entrepreneurship, 2026  
